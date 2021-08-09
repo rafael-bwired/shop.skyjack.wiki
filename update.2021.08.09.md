@@ -1,5 +1,6 @@
-# PRODUCTION: /var/www/shop.skyjack.com/public_html
-    https://shop.skyjack.com/
+# PRODUCTION: 
+### https://shop.skyjack.com/
+    /var/www/shop.skyjack.com/public_html
 
 ```
  Name                                   Installed Version  Proposed version  Message
@@ -11,8 +12,9 @@
  Dexp Block Animation (dexp_animation)  Unknown            Unknown           Project was not packaged by drupal.org but obtained from git. You need to enable git_deploy
                                                                             module
 ```
-# DEVELOPMENT: /var/www/skyjackshop.bwired.support/public_html
-    https://skyjackshop.bwired.support/
+# DEVELOPMENT:
+### https://skyjackshop.bwired.support/
+    /var/www/skyjackshop.bwired.support/public_html
 
 ```
  Name                                   Installed Version  Proposed version  Message
