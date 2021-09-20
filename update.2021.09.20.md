@@ -29,7 +29,8 @@
  Dexp Block Animation (dexp_animation)  Unknown            Unknown           Project was not packaged by drupal.org but obtained from git. You need to enable git_deploy
                                                                              module
 ```
-    # NO UPDATE
+# NO UPDATE
+
         * popup_onload
         * ubercart
         * uc_ajax_cart
